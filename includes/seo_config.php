@@ -41,11 +41,11 @@ switch ($current_page) {
     case 'index.php':
         // Accueil
         if ($is_english) {
-            $meta_title = "Available Kittens & Cats | Nyx European Maine Coon";
-            $meta_description = "Adopt a European Maine Coon kitten in Montreal. Check our available kittens with wild looks and great health.";
+            $meta_title = "Available & Reserved Kittens & Cats | Nyx European Maine Coon";
+            $meta_description = "Adopt a European Maine Coon kitten in Montreal. Check our available and reserved kittens with wild looks and great health.";
         } else {
-            $meta_title = "Chatons & Chats Disponibles | Nyx European Maine Coon";
-            $meta_description = "Adoptez un chaton Maine Coon Européen à Montréal. Consultez nos chatons disponibles avec un look sauvage et une excellente santé.";
+            $meta_title = "Chatons & Chats Disponibles et Réservés | Nyx European Maine Coon";
+            $meta_description = "Adoptez un chaton Maine Coon Européen à Montréal. Consultez nos chatons disponibles et réservés avec un look sauvage et une excellente santé.";
         }
         break;
 
@@ -71,11 +71,11 @@ switch ($current_page) {
 
     case 'chatons_reserves.php':
         if ($is_english) {
-            $meta_title = "Reserved Kittens | Nyx European Maine Coon";
-            $meta_description = "See our previously adopted Maine Coon kittens who have found their forever homes.";
+            $meta_title = "Sold Kittens & Cats | Nyx European Maine Coon";
+            $meta_description = "See our sold Maine Coon kittens who have joined their forever homes.";
         } else {
-            $meta_title = "Chatons Réservés | Nyx European Maine Coon";
-            $meta_description = "Voir nos chatons Maine Coon précédemment adoptés qui ont trouvé leur famille pour la vie.";
+            $meta_title = "Chatons & Chats Vendus | Nyx European Maine Coon";
+            $meta_description = "Voir nos chatons Maine Coon vendus qui ont rejoint leur famille pour la vie.";
         }
         break;
 

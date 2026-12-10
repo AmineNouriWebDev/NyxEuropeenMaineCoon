@@ -147,7 +147,7 @@
           <div class="nav-buttons">
             <a href="index.php" class="nav-btn">
               <span>CHATONS & CHATS</span>
-              <span>DISPONIBLES</span>
+              <span>DISPONIBLES / RÉSERVÉS</span>
             </a>
             <a href="kings.php" class="nav-btn">
               <span>KINGS</span>
@@ -157,7 +157,7 @@
             </a>
             <a href="chatons_reserves.php" class="nav-btn">
               <span>CHATONS & CHATS</span>
-              <span>RÉSERVÉS</span>
+              <span>VENDUS</span>
             </a>
             <a href="portees_a_venir.php" class="nav-btn">
               <span>PORTÉES</span>
@@ -218,10 +218,10 @@
         </div>
         
         <!-- Navigation Links -->
-        <a href="index.php" class="mobile-nav-link">CHATONS & CHATS DISPONIBLES</a>
+        <a href="index.php" class="mobile-nav-link">CHATONS & CHATS DISPONIBLES / RÉSERVÉS</a>
         <a href="kings.php" class="mobile-nav-link">KINGS</a>
         <a href="queens.php" class="mobile-nav-link">QUEENS</a>
-        <a href="chatons_reserves.php" class="mobile-nav-link">CHATONS & CHATS RÉSERVÉS</a>
+        <a href="chatons_reserves.php" class="mobile-nav-link">CHATONS & CHATS VENDUS</a>
         <a href="portees_a_venir.php" class="mobile-nav-link">PORTÉES À VENIR</a>
         <a href="adoption.php" class="mobile-nav-link">PROCESSUS D'ADOPTION</a>
         <a href="contact.php" class="mobile-nav-link">CONTACTS & INFO</a>

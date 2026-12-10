@@ -36,10 +36,10 @@
 
 
     <div class="footer-links">
-      <a href="index.php">Available Kittens & Cats</a>
+      <a href="index.php">Available / Reserved Kittens & Cats</a>
       <a href="kings.php">Kings</a>
       <a href="queens.php">Queens</a>
-      <a href="chatons_reserves.php">Reserved Kittens & Cats</a>
+      <a href="chatons_reserves.php">Sold Kittens & Cats</a>
       <a href="portees_a_venir.php">Upcoming Litters</a>
       <a href="adoption.php">Adoption Process</a>
       <a href="contact.php">Contact & Info</a>

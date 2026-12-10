@@ -145,7 +145,7 @@
           <!-- Navigation Buttons -->
           <div class="nav-buttons">
             <a href="index.php" class="nav-btn">
-              <span>AVAILABLE</span>
+              <span>AVAILABLE / RESERVED</span>
               <span>KITTENS & CATS</span>
             </a>
             <a href="kings.php" class="nav-btn">
@@ -155,7 +155,7 @@
               <span>QUEENS</span>
             </a>
             <a href="chatons_reserves.php" class="nav-btn">
-              <span>RESERVED</span>
+              <span>SOLD</span>
               <span>KITTENS & CATS</span>
             </a>
             <a href="portees_a_venir.php" class="nav-btn">
@@ -217,10 +217,10 @@
         </div>
         
         <!-- Navigation Links -->
-        <a href="index.php" class="mobile-nav-link">AVAILABLE KITTENS & CATS</a>
+        <a href="index.php" class="mobile-nav-link">AVAILABLE / RESERVED KITTENS & CATS</a>
         <a href="kings.php" class="mobile-nav-link">KINGS</a>
         <a href="queens.php" class="mobile-nav-link">QUEENS</a>
-        <a href="chatons_reserves.php" class="mobile-nav-link">RESERVED KITTENS & CATS</a>
+        <a href="chatons_reserves.php" class="mobile-nav-link">SOLD KITTENS & CATS</a>
         <a href="portees_a_venir.php" class="mobile-nav-link">UPCOMING LITTERS</a>
         <a href="adoption.php" class="mobile-nav-link">ADOPTION PROCESS</a>
         <a href="contact.php" class="mobile-nav-link">CONTACT & INFO</a>

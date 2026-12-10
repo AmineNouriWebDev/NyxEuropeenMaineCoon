@@ -48,7 +48,7 @@ function get_cats_from_db($pdo, $status = 'available')
             $params = [$status];
         }
         
-        $sql .= " ORDER BY c.created_at DESC";
+        $sql .= " ORDER BY CASE WHEN c.status = 'available' THEN 0 WHEN c.status = 'reserved' THEN 1 ELSE 2 END, c.created_at DESC";
         
         $stmt = $pdo->prepare($sql);
         $stmt->execute($params);

@@ -3,8 +3,8 @@ require_once 'includes/config.php';
 require_once 'includes/functions.php';
 include 'includes/header.php';
 
-// Récupération des chatons réservés ou vendus
-$cats = get_cats_from_db($pdo, ['reserved', 'sold']);
+// Récupération des chatons et chats vendus
+$cats = get_cats_from_db($pdo, 'sold');
 ?>
 
 <!-- Spacer pour le menu fixe -->
@@ -12,8 +12,8 @@ $cats = get_cats_from_db($pdo, ['reserved', 'sold']);
 
 <!-- Purple Hero Header -->
 <div class="litter-hero text-center py-5">
-    <h1 class="font-weight-bold display-4" style="margin-top: 200px; font-family: 'Amatic SC', cursive;">Chatons & chats réservés</h1>
-    <p class="lead" style="color: rgba(255,255,255,0.9);">Ces chatons ont déjà trouvé leur famille pour la vie</p>
+    <h1 class="font-weight-bold display-4" style="margin-top: 200px; font-family: 'Amatic SC', cursive;">Chatons & chats vendus</h1>
+    <p class="lead" style="color: rgba(255,255,255,0.9);">Ces chatons ont déjà rejoint leur famille pour la vie</p>
 </div>
 
 <!-- Reserved Section -->
@@ -24,7 +24,7 @@ $cats = get_cats_from_db($pdo, ['reserved', 'sold']);
     <div class="row" id="cats-grid">
       <?php if(empty($cats)): ?>
           <div class="col-12 text-center p-5">
-              <h3>Aucun chaton réservé pour le moment (tous sont disponibles !).</h3>
+              <h3>Aucun chaton vendu pour le moment.</h3>
           </div>
       <?php else: ?>
           <?php foreach ($cats as $cat): ?>

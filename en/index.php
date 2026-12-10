@@ -3,8 +3,8 @@ require_once '../includes/config.php';
 require_once '../includes/functions.php';
 include 'includes/header.php';
 
-// Récupération des chatons disponibles
-$cats = get_cats_from_db($pdo, 'available');
+// Fetch available and reserved kittens & cats
+$cats = get_cats_from_db($pdo, ['available', 'reserved']);
 ?>
 
 <script>
@@ -84,7 +84,7 @@ $cats = get_cats_from_db($pdo, 'available');
     
     <div class="section-title">
       <h2>
-        Our <span style="color: var(--accent-color)">Available Kittens & Cats</span>
+        Our <span style="color: var(--accent-color)">Available & Reserved</span> Kittens & Cats
       </h2>
       <p class="mt-3" style="max-width: 600px; margin: 0 auto">
         Each kitten is socialized, examined, and ready to bring joy to your home
@@ -146,7 +146,11 @@ $cats = get_cats_from_db($pdo, 'available');
                       </a>
                     <?php endif; ?>
                   </div>
-                  <!-- Badge "Disponible" supprimé car tous les chatons de cette page sont disponibles -->
+                  <?php if (($cat['status'] ?? '') === 'reserved'): ?>
+                    <div class="kitten-status reserved text-white">Reserved</div>
+                  <?php else: ?>
+                    <div class="kitten-status available text-white">Available</div>
+                  <?php endif; ?>
                 </div>
                 
                 <div class="kitten-details">
@@ -235,6 +239,7 @@ $cats = get_cats_from_db($pdo, 'available');
                   
                   <!-- Prix réorganisés : CAD puis USD avec anciens prix -->
                   <!-- Prix stylisés -->
+                  <?php if (!empty($cat['price_cad']) || !empty($cat['price_usd'])): ?>
                   <div class="kitten-price-container mt-3 px-3 py-2" style="background: #f8f9fa; border-radius: 12px; border: 1px solid #eee;">
                       <?php if (!empty($cat['price_cad'])): ?>
                         <div class="d-flex justify-content-between align-items-center mb-1">
@@ -266,6 +271,7 @@ $cats = get_cats_from_db($pdo, 'available');
                         </div>
                       <?php endif; ?>
                   </div>
+                  <?php endif; ?>
 
                   <!-- Boutons Parents -->
                   <div class="d-flex justify-content-between mt-3" style="gap: 10px;">
